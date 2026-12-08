@@ -13,10 +13,8 @@
 #define DEFAULT 0
 #define LOWER 1
 #define RAISE 3
-#define ADJUST  3
+#define ADJUST  2
 
-#define LAYER_0 0
-#define ADJST 2
 / {
     keymap {
         compatible = "zmk,keymap";
